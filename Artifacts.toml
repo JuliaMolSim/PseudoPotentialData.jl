@@ -1,3 +1,63 @@
+["blps.nc.nr.lda.v1_0.canonical.psp8"]
+elements = ["Li", "Mg", "Al", "Si", "P", "Ga", "As", "In", "Sb"]
+extra = ["canonical"]
+version = "1.0"
+relativistic = "nr"
+extension = "psp8"
+license = "CC BY-ND 4.0"
+functional = "lda"
+pseudolibrary_version = "0.2.3"
+program = "blps"
+type = "nc"
+lazy = true
+collection = "blps"
+git-tree-sha1 = "bb721b561d92d7ad93c1e42e3f4434304d6f8375"
+extracted_on = "2026-12-22T17:01:00.577"
+
+    [["blps.nc.nr.lda.v1_0.canonical.psp8".download]]
+    url = "https://github.com/JuliaMolSim/PseudoLibrary/releases/download/v0.2.3/blps.nc.nr.lda.v1_0.canonical.psp8.tar.gz"
+    sha256 = "8695638004f6ccc3d59f59d934b8fc5a95447f9c5115f970c53583578896d12b"
+
+["blps.nc.nr.pbe.v1_0.li1.psp8"]
+elements = ["Li", "Mg", "Al", "Si", "P", "Ga", "As", "In", "Sb"]
+extra = ["li1"]
+version = "1.0"
+relativistic = "nr"
+extension = "psp8"
+license = "CC BY-ND 4.0"
+functional = "pbe"
+pseudolibrary_version = "0.2.3"
+program = "blps"
+type = "nc"
+lazy = true
+collection = "blps"
+git-tree-sha1 = "30cef589e68793c476268762d36160673dccf853"
+extracted_on = "2026-12-22T17:01:00.612"
+
+    [["blps.nc.nr.pbe.v1_0.li1.psp8".download]]
+    url = "https://github.com/JuliaMolSim/PseudoLibrary/releases/download/v0.2.3/blps.nc.nr.pbe.v1_0.li1.psp8.tar.gz"
+    sha256 = "4382d444fc7abdfd42b2098ef6020697a515eed8609066b7cf1c180013c69bca"
+
+["blps.nc.nr.pbe.v1_0.li2.psp8"]
+elements = ["Li", "Mg", "Al", "Si", "P", "Ga", "As", "In", "Sb"]
+extra = ["li2"]
+version = "1.0"
+relativistic = "nr"
+extension = "psp8"
+license = "CC BY-ND 4.0"
+functional = "pbe"
+pseudolibrary_version = "0.2.3"
+program = "blps"
+type = "nc"
+lazy = true
+collection = "blps"
+git-tree-sha1 = "3bda6bd8820dec595ccad7e45ceb84abb4698694"
+extracted_on = "2026-12-22T17:01:00.615"
+
+    [["blps.nc.nr.pbe.v1_0.li2.psp8".download]]
+    url = "https://github.com/JuliaMolSim/PseudoLibrary/releases/download/v0.2.3/blps.nc.nr.pbe.v1_0.li2.psp8.tar.gz"
+    sha256 = "72d263ea1c90ef570e5b3f71e09930af6be0206925abb7af1444bc071dc79f70"
+
 ["cp2k.nc.sr.lda.v0_1.semicore.gth"]
 functional = "lda"
 elements = ["H", "He", "Li", "Be", "B", "C", "N", "O", "F", "Ne", "Na", "Mg", "Al", "Si", "P", "S", "Cl", "Ar", "K", "Ca", "Sc", "Ti", "V", "Cr", "Mn", "Fe", "Co", "Ni", "Cu", "Zn", "Ga", "Ge", "As", "Se", "Br", "Kr", "Rb", "Sr", "Y", "Zr", "Nb", "Mo", "Tc", "Ru", "Rh", "Pd", "Ag", "Cd", "In", "Sn", "Sb", "Te", "I", "Xe", "Cs", "Ba", "La", "Ce", "Pr", "Nd", "Pm", "Sm", "Eu", "Gd", "Tb", "Dy", "Ho", "Er", "Tm", "Yb", "Lu", "Hf", "Ta", "W", "Re", "Os", "Ir", "Pt", "Au", "Hg", "Tl", "Pb", "Bi", "Po", "At", "Rn", "Ac", "Th", "Pa", "U", "Np", "Pu", "Am", "Cm", "Bk", "Cf", "Es", "Fm", "Md", "No", "Lr"]
